@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Keil: Build",
+      "type": "shell",
+      "command": "C:/Keil_v5/UV4/UV4.exe",
+      "args": [
+        "-b",
+        "${workspaceFolder}/MDK/led_blink.uvprojx",
+        "-j0",
+        "-o",
+        "${workspaceFolder}/MDK/build.log"
+      ],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Keil: Download",
+      "type": "shell",
+      "command": "C:/Keil_v5/UV4/UV4.exe",
+      "args": [
+        "-f",
+        "${workspaceFolder}/MDK/led_blink.uvprojx",
+        "-j0",
+        "-o",
+        "${workspaceFolder}/MDK/download.log"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

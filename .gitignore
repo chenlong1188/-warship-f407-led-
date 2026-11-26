@@ -1,0 +1,15 @@
+MDK/Objects/
+MDK/Listings/
+MDK/DebugConfig/
+MDK/*.log
+MDK/*.axf
+MDK/*.hex
+MDK/*.bin
+MDK/*.map
+MDK/*.uvguix.*
+MDK/*.uvoptx
+MDK/.vscode/
+build/
+*.elf
+*.map
+.vscode/ipch/

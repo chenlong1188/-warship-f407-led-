@@ -1,0 +1,18 @@
+name: build
+
+on: [push, pull_request]
+
+jobs:
+  gcc-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ARM GCC
+        run: sudo apt-get update && sudo apt-get install -y gcc-arm-none-eabi
+      - name: Build firmware
+        run: make
+      - name: Upload hex
+        uses: actions/upload-artifact@v4
+        with:
+          name: led-blink-hex
+          path: build/led_blink.hex
